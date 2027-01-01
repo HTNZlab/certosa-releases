@@ -10,41 +10,21 @@ scadenza di prova.
 [Apri Certosa sul web](https://certosa.htnzlab.it/) ·
 [Pagina del prodotto e download](https://htnzlab.it/prodotto/certosa)
 
-## Certosa 0.3.10 — Windows e Web/PWA
+## [Certosa 0.5.1](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.5.1) — Windows e Web/PWA
 
-La scrittura predefinita segue le righe del quaderno. I nuovi quaderni usano
-Testo continuo; quelli esistenti conservano la modalità salvata. Cambiare modalità
-conserva testo, formattazione, note, media e distribuzione delle pagine già scritte.
-Compatibile con MCP alpha.3.
+Mentre scrivi, scegli **Formato** per impaginare il testo o inserire un video. Con IndexedDB e spazio sufficiente puoi aggiungere video fino a 100 MB. Altre modalità di archiviazione possono avere limiti inferiori. I dorsi dei quaderni mantengono le proporzioni e il manuale illustrato si apre dal volume con il punto interrogativo.
 
-Importando testo, il quaderno cresce oltre le pagine iniziali fino al limite
-compatibile di 10.000 pagine, poi viene creato il volume successivo della stessa
-serie. Pagine autonome conserva l’impaginazione dei libri con figure; le
-impostazioni spiegano la differenza.
+- [Programma di installazione per Windows x64](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-windows-setup.exe) · [ZIP portatile](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-windows-portabile.zip)
+- [Apri la Web/PWA](https://certosa.htnzlab.it/) · [Pacchetto Web/PWA](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-web.zip)
+- [Sorgenti dell'applicazione](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-sorgenti.zip) · [Istruzioni per compilare](WINDOWS-BUILD.md)
+- [Impronte SHA-256](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/SHA256SUMS.txt) · [Istruzioni per Windows](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/LEGGIMI-WINDOWS.txt)
+- [Certosa MCP](https://github.com/HTNZlab/certosa-mcp) · [Pacchetti Linux precedenti (0.3.4)](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4)
 
-- [Windows x64 — installer](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-setup.exe)
-- [Windows x64 — portatile](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-portabile.zip)
-- [Sorgenti Windows con wrapper Rust/Tauri e frontend](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-sorgenti.zip)
-- [Apri la Web/PWA](https://certosa.htnzlab.it/)
-- [Pacchetto Web/PWA](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-web.zip)
-- [HTML offline con codice client](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-offline.html)
-- [SHA256SUMS](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/SHA256SUMS.txt) · [Manifest Windows](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/MANIFEST-WINDOWS.json)
-- [MCP 0.0.6-alpha.3](https://github.com/HTNZlab/certosa-mcp/releases/tag/v0.0.6-alpha.3)
+**Prima di aggiornare**, esporta una copia cifrata `.certosa` e conserva la password. Chiudi Certosa e mantieni le cartelle `Certosa-dati` e `Risorse` e i dati del browser. Se usi la versione portatile, estrai lo ZIP completo prima di aprire Certosa.
 
-Windows richiede WebView2. Build native-lite, con lettura tramite voce del
-dispositivo; modelli TTS opzionali non inclusi. Eseguibili non firmati.
-Collaudati su Windows 11 x64: installer, portatile, archivio cifrato, riavvio,
-import/export PNG/PDF/WAV, conservazione del quaderno 0.3.8 e dei dati dopo disinstallazione.
+Su Windows 10 o 11 x64 serve WebView2. I due pacchetti Windows sono privi di firma digitale. Il modello facoltativo delle voci Lorenzo e Ginevra occupa circa 923 MB e si scarica separatamente.
 
-Nel portatile, conservare **Certosa-dati** accanto all'EXE. Esportare una copia
-`.certosa` con la propria password prima dell'aggiornamento. Non cancellare i dati
-per aggiornare il programma. [Compilare dai sorgenti](WINDOWS-BUILD.md).
-La ricerca non include contenuto PDF, OCR e nomi degli allegati.
-I pacchetti Linux precedenti restano disponibili nella [release 0.3.4](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4).
-
-## Pacchetti desktop precedenti — 0.3.4
-
-[Download storici 0.3.4](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4).
+Gli archivi automatici di GitHub contengono la documentazione della repository. Per il codice dell'applicazione Web/PWA e Windows scarica **Certosa-0.5.1-sorgenti.zip**.
 
 ## Licenza
 
@@ -65,7 +45,7 @@ corrente** e non vengono retroattivamente rilicenziati: per ciascun vecchio
 pacchetto resta applicabile la licenza inclusa al suo interno al momento della
 pubblicazione.
 
-Per usare Certosa oggi, scegli la Web/PWA oppure i download Windows 0.3.10
+Per usare Certosa oggi, scegli la Web/PWA oppure i download Windows 0.5.1
 indicati sopra. I pacchetti Linux storici restano alla 0.3.4.
 
 ## Conservare i quaderni

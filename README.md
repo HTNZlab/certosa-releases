@@ -12,39 +12,21 @@ activation code, paid licence or trial expiry is required.
 [Open Certosa](https://certosa.htnzlab.it/) ·
 [Product page and downloads](https://htnzlab.it/prodotto/certosa)
 
-## Certosa 0.3.10 — Windows and Web/PWA
+## [Certosa 0.5.1](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.5.1) — Windows and Web/PWA
 
-Default writing follows one ruled line per text line. New notebooks use continuous
-text; existing notebooks keep their saved mode. Switching modes preserves existing
-page content, formatting, notes and media. Compatible with MCP alpha.3.
+Choose **Format** while writing to style text or add a video. With IndexedDB and enough free space, you can insert videos up to 100 MB. Other storage modes may allow smaller files. Book spines keep their proportions and the illustrated manual opens from the volume marked with a question mark.
 
-Text import grows a notebook beyond its initial pages up to the compatible limit
-of 10,000 pages, then creates the next numbered volume. Independent pages retain
-the layout of illustrated books. The settings explain both modes.
+- [Windows x64 installer](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-windows-setup.exe) · [Portable ZIP](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-windows-portabile.zip)
+- [Open the Web/PWA](https://certosa.htnzlab.it/) · [Web/PWA package](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-web.zip)
+- [Application source code](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-sorgenti.zip) · [Build instructions](WINDOWS-BUILD.md)
+- [SHA-256 checksums](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/SHA256SUMS.txt) · [Windows instructions](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/LEGGIMI-WINDOWS.txt)
+- [Certosa MCP](https://github.com/HTNZlab/certosa-mcp) · [Earlier Linux packages (0.3.4)](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4)
 
-- [Windows x64 — installer](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-setup.exe)
-- [Windows x64 — portable](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-portabile.zip)
-- [Windows source: Rust/Tauri wrapper and embedded client frontend](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-windows-sorgenti.zip)
-- [Open the Web/PWA](https://certosa.htnzlab.it/)
-- [Web/PWA package](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-web.zip)
-- [Offline HTML with client code](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/Certosa-0.3.10-offline.html)
-- [SHA256SUMS](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/SHA256SUMS.txt) · [Windows manifest](https://github.com/HTNZlab/certosa-releases/releases/download/v0.3.10/MANIFEST-WINDOWS.json)
-- [MCP 0.0.6-alpha.3](https://github.com/HTNZlab/certosa-mcp/releases/tag/v0.0.6-alpha.3)
+**Before updating**, export an encrypted `.certosa` backup and keep the password. Close Certosa and preserve `Certosa-dati`, `Risorse` and your browser data. Extract the entire portable ZIP before starting Certosa.
 
-Windows requires WebView2. Native-lite uses the device's speech voice; optional
-TTS models are excluded. Binaries are unsigned. Tested on Windows 11 x64:
-installer, portable app, encrypted archives, full restart, PNG/PDF/WAV roundtrip,
-upgrade from 0.3.8, and library preservation during uninstall.
+Windows 10 or 11 x64 requires WebView2. Both Windows packages are unsigned. The optional voice model shared by Lorenzo and Ginevra is a separate download of about 923 MB.
 
-Keep **Certosa-dati** beside the portable EXE. Before updating, export a
-password-protected `.certosa` backup. Preserve the data folder when replacing
-the program. [Build from source](WINDOWS-BUILD.md).
-PDF content, OCR and attachment filenames are not indexed.
-Previous Linux packages remain in [release 0.3.4](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4).
-
-## Pacchetti desktop precedenti — 0.3.4
-
-[Download storici 0.3.4](https://github.com/HTNZlab/certosa-releases/releases/tag/v0.3.4).
+GitHub's automatic source archives contain the documentation for this repository. For the Web/PWA and Windows application code, use **Certosa-0.5.1-sorgenti.zip**.
 
 ## Your notebooks
 

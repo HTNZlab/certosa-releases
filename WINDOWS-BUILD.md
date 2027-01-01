@@ -1,20 +1,26 @@
-# Build Windows 0.3.10
+# Build Certosa 0.5.1 for Windows and Web/PWA
 
-The release source ZIP includes the Rust/Tauri wrapper, lockfiles, NSIS template,
-license resources and the exact HTML/CSS/JavaScript frontend/media used for the native build.
-Use an x64 Visual Studio Developer PowerShell with C++ Build Tools, Rust and Node.
+Download [Certosa-0.5.1-sorgenti.zip](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/Certosa-0.5.1-sorgenti.zip) and check it against [SHA256SUMS.txt](https://github.com/HTNZlab/certosa-releases/releases/download/v0.5.1/SHA256SUMS.txt). Extract the archive to a writable folder. The top-level `README.md` and `LEGGIMI.md` in the archive contain the English and Italian instructions. `SOURCE-MANIFEST.json` lists the source files and their SHA-256 hashes.
 
-1. Extract `Certosa-0.3.10-windows-sorgenti.zip` into a working directory.
-2. Run `npm ci` in `packaging/tauri`.
-3. Run `cargo fetch --locked` in `packaging/tauri/src-tauri` to populate the Cargo cache.
-4. From the extracted root, run `powershell -File packaging/build-windows.ps1`.
+## Web/PWA
 
-The build script compiles offline after dependencies are fetched. It records
-frontend, EXE and installer hashes in `dist/native-build.json`. The SDK/toolchain
-and archive timestamps may differ from the published build; compare the included
-frontend/source manifest and recorded provenance, not an assumed reproducible EXE hash.
+Use Python 3.10 or later. Run this command from the extracted source directory.
 
-The NSIS payload has the `NSS` bundle marker; the standalone EXE has `UNK`.
-This is an expected three-byte bundler distinction. Both variants were tested.
-The binaries are unsigned and require WebView2. Tests used isolated H: project
-directories and synthetic encrypted archives; no personal notebooks were used.
+```sh
+python build.py --runtime-only --offline --pacchetti
+```
+
+Serve `dist/pwa/` over HTTPS or localhost.
+
+## Windows x64
+
+Install Python 3.10 or later, Node.js with npm, Rust, Visual Studio C++ Build Tools, the Windows SDK and WebView2. Start in the extracted source directory.
+
+```powershell
+python build.py --native-lite --offline --pacchetti
+cd packaging/tauri
+npm ci
+npm run build
+```
+
+Keep the npm and Cargo lockfiles. The optional neural voice model is downloaded separately. The Windows packages distributed with this release are unsigned.
